@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/253A6C624A4991D560CFE312AA83F79B18E84AFE6D508DE2A48283372492466E/comparebundlesql.exe' 
+$url        = 'https://chocolatey.devart.com/files/7E36D9EDB267789BEF775665689010314FE7DB1F4F39D14D209A8876E3413BB5/comparebundlesql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
   softwareName  = 'Compare Bundle for SQL Server' 
-  checksum      = '253A6C624A4991D560CFE312AA83F79B18E84AFE6D508DE2A48283372492466E'
+  checksum      = '7E36D9EDB267789BEF775665689010314FE7DB1F4F39D14D209A8876E3413BB5'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
