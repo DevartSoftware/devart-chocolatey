@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/567C3DBDCD94CCD438BD2169CA07B4D03391F8395481F758ABA1850D847CC3CB/eventprofilersql.exe' 
+$url        = 'https://chocolatey.devart.com/files/A108955B2549FE3551F5F66F8FFACCFF1C946961B4EA19A872A86DBD58F33379/eventprofilersql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Event Profiler for SQL Server, v2026.2.109' 
-  checksum      = '567C3DBDCD94CCD438BD2169CA07B4D03391F8395481F758ABA1850D847CC3CB'
+  softwareName  = 'dbForge Event Profiler for SQL Server, v2026.3.66' 
+  checksum      = 'A108955B2549FE3551F5F66F8FFACCFF1C946961B4EA19A872A86DBD58F33379'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
