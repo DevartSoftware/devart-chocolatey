@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/ACFE3E40D2C1B5DC86BA37917E6D70FE7B52455B31A6821A08A65DCD9F5F1469/dbforgepostgresql.exe' 
+$url        = 'https://chocolatey.devart.com/files/7F0188AFD373606B620DADEF63CB941779DD94B0FE6667324BBE8335BE296770/dbforgepostgresql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Studio for PostgreSQL, v2026.2.109' 
-  checksum      = 'ACFE3E40D2C1B5DC86BA37917E6D70FE7B52455B31A6821A08A65DCD9F5F1469'
+  softwareName  = 'dbForge Studio for PostgreSQL, v2026.3.66' 
+  checksum      = '7F0188AFD373606B620DADEF63CB941779DD94B0FE6667324BBE8335BE296770'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
