@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/97F24902A0E8DA2B8585AE6D9EAFA6D062B6986E8163BE83E9D37CF632806D8D/querybuildermysql.exe' 
+$url        = 'https://chocolatey.devart.com/files/87D699460816D0BF0968E69FD623EFDE2F98276CBD1900594FC4DBE831BF3351/querybuildermysql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Query Builder for MySQL, v2026.2.109' 
-  checksum      = '97F24902A0E8DA2B8585AE6D9EAFA6D062B6986E8163BE83E9D37CF632806D8D'
+  softwareName  = 'dbForge Query Builder for MySQL, v2026.3.66' 
+  checksum      = '87D699460816D0BF0968E69FD623EFDE2F98276CBD1900594FC4DBE831BF3351'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
