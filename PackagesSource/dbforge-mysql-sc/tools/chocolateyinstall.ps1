@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/6D272D287FDE0EDD36366935804FA2B335FC0C2E19235EDF306A01F87D14707E/schemacomparemysql.exe' 
+$url        = 'https://chocolatey.devart.com/files/34366F8636E389D91F60A290EBACD79C93EE7DDF82FA4E913B4B8BAB196C1BDB/schemacomparemysql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Schema Compare for MySQL, v2026.2.109' 
-  checksum      = '6D272D287FDE0EDD36366935804FA2B335FC0C2E19235EDF306A01F87D14707E'
+  softwareName  = 'dbForge Schema Compare for MySQL, v2026.3.66' 
+  checksum      = '34366F8636E389D91F60A290EBACD79C93EE7DDF82FA4E913B4B8BAB196C1BDB'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
