@@ -1,7 +1,7 @@
 <package>
     <metadata>
         <id>dbforge-sql-im</id>
-        <version>2026.2.109</version>
+        <version>2026.3.66</version>
         <title>dbForge Index Manager for SQL Server</title>
         <description>The tool for detecting and analyzing index fragmentation issues
 
@@ -16,7 +16,7 @@ The tool is a part of the SQL Tools package, and it is also available as a separ
         <projectUrl>https://www.devart.com/dbforge/sql/index-manager/</projectUrl>
         <iconUrl>https://cdn.jsdelivr.net/gh/DevartSoftware/devart-chocolatey@master/ProductsPng/dbforge-sql-index-manager.svg</iconUrl>
         <licenseUrl>https://www.devart.com/using-website/eula.html</licenseUrl>
-        <releaseNotes>https://chocolatey.devart.com/files/BFB57074C847E5BE6FF890CA9A0D3B97BD6E9D53886F6F423CEA1882D3D4BAFB/revision_history.html</releaseNotes>
+        <releaseNotes>https://chocolatey.devart.com/files/B4D268C38FB4B58A369835178D693405277B919CBBB44E6BE16F1BC890544A2D/revision_history.html</releaseNotes>
         <tags>MSSQL Database SQL Tools SQLServer Rebuild Index Frangmentation Defrag</tags>
         <packageSourceUrl>https://github.com/DevartSoftware/devart-chocolatey/tree/master/PackagesSource/dbforge-sql-im</packageSourceUrl>
         <docsUrl>https://docs.devart.com/index-manager/</docsUrl>

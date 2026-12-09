@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/BFB57074C847E5BE6FF890CA9A0D3B97BD6E9D53886F6F423CEA1882D3D4BAFB/indexmanagersql.exe' 
+$url        = 'https://chocolatey.devart.com/files/B4D268C38FB4B58A369835178D693405277B919CBBB44E6BE16F1BC890544A2D/indexmanagersql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Index Manager for SQL Server, v2026.2.109' 
-  checksum      = 'BFB57074C847E5BE6FF890CA9A0D3B97BD6E9D53886F6F423CEA1882D3D4BAFB'
+  softwareName  = 'dbForge Index Manager for SQL Server, v2026.3.66' 
+  checksum      = 'B4D268C38FB4B58A369835178D693405277B919CBBB44E6BE16F1BC890544A2D'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
