@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/9F56D862B34E5BC0A05818C5F0E2B18555EEF3871C47FFB880BB849AC440AC78/comparebundleoracle.exe' 
+$url        = 'https://chocolatey.devart.com/files/CE4CC4845C29A51D17DC0605BB60406C051285E9F349A8AE5F06B7C42D31CE2E/comparebundleoracle.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
   softwareName  = 'Compare Bundle for Oracle' 
-  checksum      = '9F56D862B34E5BC0A05818C5F0E2B18555EEF3871C47FFB880BB849AC440AC78'
+  checksum      = 'CE4CC4845C29A51D17DC0605BB60406C051285E9F349A8AE5F06B7C42D31CE2E'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
