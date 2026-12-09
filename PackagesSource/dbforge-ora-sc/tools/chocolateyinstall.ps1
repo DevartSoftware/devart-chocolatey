@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/08E1C338C064FCE9A8CE9F9FD29B7FCAED1C402579AC554BA5CE2C4D95E36726/schemacompareoracle.exe' 
+$url        = 'https://chocolatey.devart.com/files/484ACF01E49A5941E3835DE6096D4271B260409D2A9FA5D3B5C916E7A3390E16/schemacompareoracle.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Schema Compare for Oracle, v2026.2.109' 
-  checksum      = '08E1C338C064FCE9A8CE9F9FD29B7FCAED1C402579AC554BA5CE2C4D95E36726'
+  softwareName  = 'dbForge Schema Compare for Oracle, v2026.3.66' 
+  checksum      = '484ACF01E49A5941E3835DE6096D4271B260409D2A9FA5D3B5C916E7A3390E16'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
