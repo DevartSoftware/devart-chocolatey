@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/44D622AC8FF6A5FA52126ED330DBA2A556AA20AF351A185F95AD5413B8956399/monitorsql.exe' 
+$url        = 'https://chocolatey.devart.com/files/4A30E4F655504F6A68DE888BC4E27A422034689A75A598CF464761E80B486790/monitorsql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Monitor for SQL Server, v2026.2.109' 
-  checksum      = '44D622AC8FF6A5FA52126ED330DBA2A556AA20AF351A185F95AD5413B8956399'
+  softwareName  = 'dbForge Monitor for SQL Server, v2026.3.66' 
+  checksum      = '4A30E4F655504F6A68DE888BC4E27A422034689A75A598CF464761E80B486790'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
