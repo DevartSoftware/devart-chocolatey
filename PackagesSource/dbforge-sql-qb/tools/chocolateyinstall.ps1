@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/9B10ECE7C70E3F4F041E8ED2E2B132B4A7750CA54BD8D72CB5C2A7325BDFEAA1/qbuildersql.exe' 
+$url        = 'https://chocolatey.devart.com/files/167E25F169F1F02B3D77BDCA37FC7067C6C172A2E840C70690339D4045DB9439/qbuildersql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Query Builder for SQL Server, v2026.2.109' 
-  checksum      = '9B10ECE7C70E3F4F041E8ED2E2B132B4A7750CA54BD8D72CB5C2A7325BDFEAA1'
+  softwareName  = 'dbForge Query Builder for SQL Server, v2026.3.66' 
+  checksum      = '167E25F169F1F02B3D77BDCA37FC7067C6C172A2E840C70690339D4045DB9439'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
