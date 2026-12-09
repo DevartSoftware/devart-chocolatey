@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/1B5C173B4D37827073ACB475B0565B952458471045E643FAC2467C74EE7D8363/datapumpsql.exe' 
+$url        = 'https://chocolatey.devart.com/files/52EAE73C5394867CB054721702C24626330742D1B0CDD7E5C0237D1CF1CACF35/datapumpsql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Data Pump for SQL Server, v2026.2.109' 
-  checksum      = '1B5C173B4D37827073ACB475B0565B952458471045E643FAC2467C74EE7D8363'
+  softwareName  = 'dbForge Data Pump for SQL Server, v2026.3.66' 
+  checksum      = '52EAE73C5394867CB054721702C24626330742D1B0CDD7E5C0237D1CF1CACF35'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
