@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/B22DA71ACD8ACCC0F718554F7AAC94645FFCD327F082082C0F1C18FA3EB965C6/sourcecontrolsql.exe' 
+$url        = 'https://chocolatey.devart.com/files/523742531728F496C89B61873B0D3C62526D0CCF6F2E36F7801AD7E49201B8B0/sourcecontrolsql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Source Control for SQL Server, v2026.3.66' 
-  checksum      = 'B22DA71ACD8ACCC0F718554F7AAC94645FFCD327F082082C0F1C18FA3EB965C6'
+  softwareName  = 'dbForge Source Control for SQL Server, v2026.3.84' 
+  checksum      = '523742531728F496C89B61873B0D3C62526D0CCF6F2E36F7801AD7E49201B8B0'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
