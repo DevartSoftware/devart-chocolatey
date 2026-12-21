@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/A9360A0D0DE091D06ECC8C0D73E3C6AB53E112EAAC7B8ED64EA83C559E0DF1AD/datacomparesql.exe' 
+$url        = 'https://chocolatey.devart.com/files/3D787CD2D73AD62747401515663D40E66512A2C72C6C4C9658361A83F3A37E43/datacomparesql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Data Compare for SQL Server, v2026.3.66' 
-  checksum      = 'A9360A0D0DE091D06ECC8C0D73E3C6AB53E112EAAC7B8ED64EA83C559E0DF1AD'
+  softwareName  = 'dbForge Data Compare for SQL Server, v2026.3.84' 
+  checksum      = '3D787CD2D73AD62747401515663D40E66512A2C72C6C4C9658361A83F3A37E43'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
