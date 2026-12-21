@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/36171285EBA66A2D844D1C78DBC2E16B293EC3B5C29D6C5002914C1E0CB0734E/datageneratorsql.exe' 
+$url        = 'https://chocolatey.devart.com/files/E1D58AB8FCCC4F0AD1F03CD45CD4E41B4F1994AEE9E6A12B9DF486338F82F540/datageneratorsql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Data Generator for SQL Server, v2026.3.66' 
-  checksum      = '36171285EBA66A2D844D1C78DBC2E16B293EC3B5C29D6C5002914C1E0CB0734E'
+  softwareName  = 'dbForge Data Generator for SQL Server, v2026.3.84' 
+  checksum      = 'E1D58AB8FCCC4F0AD1F03CD45CD4E41B4F1994AEE9E6A12B9DF486338F82F540'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
