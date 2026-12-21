@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/95A95E7E9F772A60A9A7631329D0349D823AE04DA0108163075CCBCB0F3AFE4E/searchsql.exe' 
+$url        = 'https://chocolatey.devart.com/files/E49971B6200A6BC338A174F426C8F7A1F79965038020DF3C9E09EF872830915C/searchsql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Search for SQL Server, v2026.3.66' 
-  checksum      = '95A95E7E9F772A60A9A7631329D0349D823AE04DA0108163075CCBCB0F3AFE4E'
+  softwareName  = 'dbForge Search for SQL Server, v2026.3.84' 
+  checksum      = 'E49971B6200A6BC338A174F426C8F7A1F79965038020DF3C9E09EF872830915C'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
