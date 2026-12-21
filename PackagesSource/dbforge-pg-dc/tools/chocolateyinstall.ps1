@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/57466BB5A9479E41FEB5AB8B1743B3EB6202CFECBEA6DB40306E9DDCC9F34D6C/datacomparepostgresql.exe' 
+$url        = 'https://chocolatey.devart.com/files/B54B5CFE49F8817CC555315FF5AABF344C7671E74610D8448996C8D69C23CAF3/datacomparepostgresql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Data Compare for PostgreSQL, v2026.3.66' 
-  checksum      = '57466BB5A9479E41FEB5AB8B1743B3EB6202CFECBEA6DB40306E9DDCC9F34D6C'
+  softwareName  = 'dbForge Data Compare for PostgreSQL, v2026.3.84' 
+  checksum      = 'B54B5CFE49F8817CC555315FF5AABF344C7671E74610D8448996C8D69C23CAF3'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
