@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/AA9D111E90EB7ECBD87CB77FC35BC154915E8CF34077BEF636AF14BD71985902/documenteroracle.exe' 
+$url        = 'https://chocolatey.devart.com/files/E79F31D4A7365DC38C4C18A5D4803DA81273D8F8DD931A353448691DC996A9C2/documenteroracle.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Documenter for Oracle, v2026.3.66' 
-  checksum      = 'AA9D111E90EB7ECBD87CB77FC35BC154915E8CF34077BEF636AF14BD71985902'
+  softwareName  = 'dbForge Documenter for Oracle, v2026.3.84' 
+  checksum      = 'E79F31D4A7365DC38C4C18A5D4803DA81273D8F8DD931A353448691DC996A9C2'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
