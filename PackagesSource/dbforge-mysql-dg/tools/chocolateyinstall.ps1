@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/BC00516EF6F2955FFC24E7EAFA9F1A3179F04D2125215B75C062D8392312A820/datageneratormysql.exe' 
+$url        = 'https://chocolatey.devart.com/files/96701BF281CEC70FE2F97392468B48BE4AF5FC6910B2B40D0BFE9D00D469D667/datageneratormysql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Data Generator for MySQL, v2026.3.66' 
-  checksum      = 'BC00516EF6F2955FFC24E7EAFA9F1A3179F04D2125215B75C062D8392312A820'
+  softwareName  = 'dbForge Data Generator for MySQL, v2026.3.84' 
+  checksum      = '96701BF281CEC70FE2F97392468B48BE4AF5FC6910B2B40D0BFE9D00D469D667'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
