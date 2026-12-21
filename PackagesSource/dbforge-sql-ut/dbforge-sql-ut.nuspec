@@ -1,7 +1,7 @@
 <package>
     <metadata>
         <id>dbforge-sql-ut</id>
-        <version>2026.3.66</version>
+        <version>2026.3.84</version>
         <title>dbForge Unit Test for SQL Server</title>
         <description>A tool for writing SQL unit tests with SSMS 
 
@@ -16,7 +16,7 @@ This tool is a part of the SQL Tools package, and a separate solution for SSMS i
         <projectUrl>https://www.devart.com/dbforge/sql/unit-test/</projectUrl>
         <iconUrl>https://cdn.jsdelivr.net/gh/DevartSoftware/devart-chocolatey@master/ProductsPng/dbforge-sql-unit-test.svg</iconUrl>
         <licenseUrl>https://www.devart.com/using-website/eula.html</licenseUrl>
-        <releaseNotes>https://chocolatey.devart.com/files/BD41C9A845D06DDD3B381334F9D67686379C831AC9D118B8539F477C0B05F3B7/revision_history.html</releaseNotes>
+        <releaseNotes>https://chocolatey.devart.com/files/9428F762C845177E3146FD8903EA48D3831B9A3F96DEDF13F2DE914415EAEC33/revision_history.html</releaseNotes>
         <tags>MSSQL Database SQL Tools SQLServer Unit Testing Test TSQL</tags>
         <packageSourceUrl>https://github.com/DevartSoftware/devart-chocolatey/tree/master/PackagesSource/dbforge-sql-ut</packageSourceUrl>
         <docsUrl>https://docs.devart.com/unit-test/</docsUrl>
