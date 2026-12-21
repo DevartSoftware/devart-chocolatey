@@ -1,13 +1,13 @@
 $ErrorActionPreference = 'Stop'; 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://chocolatey.devart.com/files/90B799559F2E025B58CED9FD2AA6966959C35665327E10B91BADC00E023D2EF3/dbforgemysql.exe' 
+$url        = 'https://chocolatey.devart.com/files/104EADA683B88FB9DD8D98344CA18F7DE33AAA3C94EC69A5E9DBA9BCB8A204E6/dbforgemysql.exe' 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $toolsDir
   fileType      = 'exe' 
   url           = $url 
-  softwareName  = 'dbForge Studio for MySQL, v2026.3.66' 
-  checksum      = '90B799559F2E025B58CED9FD2AA6966959C35665327E10B91BADC00E023D2EF3'
+  softwareName  = 'dbForge Studio for MySQL, v2026.3.84' 
+  checksum      = '104EADA683B88FB9DD8D98344CA18F7DE33AAA3C94EC69A5E9DBA9BCB8A204E6'
   checksumType  = 'sha256' 
   silentArgs = "/VERYSILENT /FORCECLOSEAPPLICATIONS /ngen=0 /log=`"$env:TEMP\$($env:ChocolateyPackageName)\$($env:ChocolateyPackageName).$($env:ChocolateyPackageVersion).Install.log`""
   validExitCodes= @(0, 3010, 1641)
